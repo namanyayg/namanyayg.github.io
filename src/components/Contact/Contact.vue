@@ -4,11 +4,11 @@
       .wrap
         .persp
           .title
-              a.icon(href="https://x.com/NamanyayG" target="_blank" rel="noopener noreferrer")
+              a.icon(aria-label="X" href="https://x.com/NamanyayG" target="_blank" rel="noopener noreferrer")
                 TwitterIcon
-              a.icon(href="https://www.linkedin.com/in/namanyayg/" target="_blank" rel="noopener noreferrer")
+              a.icon(aria-label="LinkedIn" href="https://www.linkedin.com/in/namanyayg/" target="_blank" rel="noopener noreferrer")
                 LinkedinIcon
-              a.icon(href="https://github.com/namanyayg/" target="_blank" rel="noopener noreferrer")
+              a.icon(aria-label="GitHub" href="https://github.com/namanyayg/" target="_blank" rel="noopener noreferrer")
                 GithubIcon
 </template>
 
@@ -51,9 +51,14 @@ a
     color $color--highlight
 
 .icon
+  display flex
+  align-items center
+  justify-content center
   color $color--title-text
   line-height 1
   svg
+    display block
+    height .875em
     width .875em
     margin 0
     transform none
