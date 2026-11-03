@@ -1,0 +1,1216 @@
+[
+  {
+    "slug": "clas",
+    "title": "Clas",
+    "year": 2012,
+    "dateLabel": "November 2012",
+    "category": "experiments",
+    "summary": "A single-page website I made at fourteen.",
+    "paragraphs": [
+      "I made Clas when I was fourteen. Clicking a section fades one panel into the next, all in plain JavaScript. I also wrote two tutorials explaining how it worked.",
+      "You can open the restored demo above. The navigation works, but the old contact form doesn’t send messages."
+    ],
+    "image": "/static/archive/clas-about.webp",
+    "dateNote": "The original Git history begins on 5 November 2012.",
+    "links": [
+      [
+        "Explore Clas",
+        "https://nmn.gl/clas/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/clas"
+      ],
+      [
+        "Archived site · 14 September 2013",
+        "https://web.archive.org/web/20130914023459/http://demos.namanyayg.com/clas/"
+      ]
+    ],
+    "imageCaption": "Clas’s restored About panel.",
+    "gallery": [
+      [
+        "clas-motive.webp",
+        "The Motive panel, reached through the original fading navigation."
+      ]
+    ]
+  },
+  {
+    "slug": "sympl",
+    "title": "Sympl.css",
+    "year": 2012,
+    "dateLabel": "November 2012",
+    "category": "design",
+    "summary": "My CSS starting point for new websites, before I made Webstiles.",
+    "paragraphs": [
+      "I kept needing a responsive grid and sensible type defaults when I started a new site, so I put them into one stylesheet. That became Sympl, which I later used for Webstiles.",
+      "The stylesheet is original. The demo page was rebuilt in 2026 to show how the grid and type work."
+    ],
+    "image": "/static/archive/sympl-desktop.webp",
+    "dateNote": "The original Git history begins on 6 November 2012.",
+    "links": [
+      [
+        "Try the grid",
+        "https://nmn.gl/sympl/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/sympl"
+      ],
+      [
+        "Archived site · 9 November 2012",
+        "https://web.archive.org/web/20121109054602/http://sympl.namanyayg.com/"
+      ]
+    ],
+    "imageCaption": "The 2026 demo of the original Sympl stylesheet.",
+    "gallery": [
+      [
+        "sympl-phone.webp",
+        "The same grid at phone width. This demo page was rebuilt in 2026.",
+        "portrait"
+      ]
+    ],
+    "restoreNote": "The working demo uses the original stylesheet. The older Wayback landing page has missing styles."
+  },
+  {
+    "slug": "webstiles",
+    "title": "Webstiles",
+    "year": 2013,
+    "dateLabel": "January 2013",
+    "category": "design",
+    "summary": "How I showed clients a design before building their whole website.",
+    "paragraphs": [
+      "I made Webstiles when I started working with clients. I needed a way to show them colors, type and interface elements before spending time on the full website.",
+      "I’d make a Webstile, send it over, and work through their feedback. It became part of my usual workflow. The responsive template runs on Sympl."
+    ],
+    "image": "/static/archive/webstiles-homepage.webp",
+    "dateNote": "January 2013 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Open Webstiles",
+        "https://nmn.gl/webstiles/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/webstiles"
+      ],
+      [
+        "Archived site · 7 January 2013",
+        "https://web.archive.org/web/20130107223029/http://webstiles.namanyayg.com/"
+      ]
+    ],
+    "imageCaption": "The original Webstiles landing page.",
+    "gallery": [
+      [
+        "webstiles-demo.webp",
+        "The Webstiles design worksheet."
+      ],
+      [
+        "webstiles-type.webp",
+        "Typography, form controls and colors in the worksheet."
+      ]
+    ]
+  },
+  {
+    "slug": "win95anim",
+    "title": "Windows 95, in CSS",
+    "year": 2013,
+    "dateLabel": "June 2013",
+    "category": "experiments",
+    "summary": "My attempt to recreate the Windows 95 launch animation in CSS.",
+    "paragraphs": [
+      "I recreated the Windows 95 launch animation with four colored squares and CSS. It’s a small experiment in what you can do with keyframes and transforms.",
+      "The restored demo has a pause button and respects reduced-motion preferences."
+    ],
+    "image": "/static/lab/win95anim.png",
+    "dateNote": "The original Git history begins on 4 June 2013.",
+    "links": [
+      [
+        "Play the animation",
+        "https://nmn.gl/win95anim/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/win95anim"
+      ],
+      [
+        "Archived site · 12 June 2013",
+        "https://web.archive.org/web/20130612053206/http://namanyayg.com/lab/win95anim/"
+      ]
+    ],
+    "gallery": [
+      [
+        "win95-animation.webp",
+        "A frame from the original CSS animation, rendered in October 2026."
+      ],
+      [
+        "win95-notes.webp",
+        "My original notes below the animation."
+      ]
+    ]
+  },
+  {
+    "slug": "musicose",
+    "title": "MusiCose",
+    "year": 2013,
+    "dateLabel": "c. 2013",
+    "category": "experiments",
+    "summary": "I made a sideways-scrolling website for a fictional band from Mars.",
+    "paragraphs": [
+      "MusiCose was my website for a fictional Martian band, with colorful panels that move sideways across the screen. You can use the keyboard to move between them.",
+      "The original site works again as a static demo. Its fictional contact controls are disabled."
+    ],
+    "image": "/static/archive/musicose-home.webp",
+    "dateNote": "Wayback preserves the site on 16 April 2013. Surviving source files carry October 2013 timestamps; the original launch date is not established.",
+    "links": [
+      [
+        "Open the demo",
+        "https://nmn.gl/old-experiments/musicose/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/old-experiments/tree/main/musicose"
+      ],
+      [
+        "Archived site · 16 April 2013",
+        "https://web.archive.org/web/20130416153252/http://demos.namanyayg.com/musicose/"
+      ]
+    ],
+    "imageCaption": "The restored MusiCose homepage.",
+    "gallery": [
+      [
+        "musicose-work.webp",
+        "The band’s work panel and original navigation."
+      ]
+    ]
+  },
+  {
+    "slug": "min-slide",
+    "title": "MinSlide",
+    "year": 2013,
+    "dateLabel": "c. 2013",
+    "category": "experiments",
+    "summary": "An early image slider I wrote in JavaScript.",
+    "paragraphs": [
+      "I made MinSlide to move between images, with slide controls and autoplay. The controls work again, but the original hosted photos are gone. The restored demo uses labeled solid-color slides in their place."
+    ],
+    "image": "/static/archive/min-slide-first.webp",
+    "dateNote": "Surviving source files carry October 2013 timestamps; the original launch date is not established.",
+    "links": [
+      [
+        "Open the demo",
+        "https://nmn.gl/old-experiments/min-slide/"
+      ],
+      [
+        "Source",
+        "https://github.com/namanyayg/old-experiments/tree/main/min-slide"
+      ]
+    ],
+    "imageCaption": "MinSlide with its restored controls. The missing photographs are represented by colors.",
+    "gallery": [
+      [
+        "min-slide-next.webp",
+        "The next slide after using the original slider."
+      ]
+    ]
+  },
+  {
+    "slug": "keyzen",
+    "title": "KeyZen",
+    "year": 2013,
+    "dateLabel": "October 2013",
+    "category": "games",
+    "summary": "I wanted to type faster, so I made a game to practise.",
+    "paragraphs": [
+      "I was obsessed with improving my typing speed. My reasoning was simple: faster typing meant faster programming. So I made KeyZen in a few hours at a hackathon.",
+      "I especially enjoyed making the pastel keyboard and animating the keys. The game won first prize that day."
+    ],
+    "image": "/static/archive/keyzen-start.webp",
+    "dateNote": "October 2013 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Play KeyZen",
+        "https://nmn.gl/KeyZen/"
+      ],
+      [
+        "Archived site · 4 January 2016",
+        "https://web.archive.org/web/20160104185051/http://projects.namanyayg.com/KeyZen/"
+      ]
+    ],
+    "restoreNote": "Click Start Level, then press Enter to begin typing.",
+    "imageCaption": "The KeyZen start screen.",
+    "gallery": [
+      [
+        "keyzen-typing.webp",
+        "The original keyboard and typing exercise in use."
+      ],
+      [
+        "keyzen-complete.webp",
+        "The result after completing the sample sentence."
+      ]
+    ]
+  },
+  {
+    "slug": "portfolio-2013",
+    "title": "The freelance years begin",
+    "year": 2013,
+    "dateLabel": "2013–2014",
+    "category": "design",
+    "summary": "My teenage freelance portfolio, while I was working at MakeUseOf.",
+    "paragraphs": [
+      "I was working as a freelance designer and front-end developer, and had started working with MakeUseOf. My portfolio included their main site, MakeUseOf TV, a music website and Webstiles.",
+      "I’d already written out how I worked with clients, from the first questions through drafts and feedback to the finished site. Webstiles was both a project in the portfolio and something I used in that process.",
+      "I found a July 2014 version with its original stylesheet and six project images. You can browse that edition again. The earlier June 2013 page survives as text, but I haven’t recovered its styles."
+    ],
+    "image": "/static/archive/portfolio-2014-home.webp",
+    "dateNote": "The page’s supporting files are dated October 2013; its surviving HTML was last modified on 9 January 2014. The restored page was captured on 25 July 2014; its matching CSS was captured on 26 July 2014.",
+    "excerpt": "Hello, I’m Namanyay Goel, a freelance designer & front end developer. I also work at MakeUseOf as their UI designer/front end developer.",
+    "links": [
+      [
+        "Open July 2014 portfolio",
+        "/static/restored/portfolio-2014/"
+      ],
+      [
+        "Archived site · 18 June 2013",
+        "https://web.archive.org/web/20130618011659/http://namanyayg.com/"
+      ]
+    ],
+    "restoreNote": "The July 2014 edition is restored. The older Wayback link still has missing styles.",
+    "imageCaption": "My July 2014 portfolio, restored with its matching stylesheet.",
+    "gallery": [
+      [
+        "portfolio-2014-work-0.webp",
+        "My MakeUseOf work in the 2014 portfolio."
+      ],
+      [
+        "portfolio-2014-work-1.webp",
+        "Coin Market Basket, with its original market-table screenshot."
+      ],
+      [
+        "portfolio-2014-work-2.webp",
+        "The Technophilia podcast page I made for MakeUseOf."
+      ],
+      [
+        "portfolio-2014-work-3.webp",
+        "Oh, The Things You Can Buy, an earlier store design."
+      ],
+      [
+        "portfolio-2014-work-4.webp",
+        "Webstiles in the 2014 portfolio."
+      ],
+      [
+        "portfolio-2014-work-5.webp",
+        "TLDR;Tech, with a surviving screenshot of the original news page."
+      ]
+    ]
+  },
+  {
+    "slug": "betaplus",
+    "title": "beta+",
+    "year": 2013,
+    "dateLabel": "February–March 2013",
+    "category": "design",
+    "summary": "A website I designed for an electronic musician in Philadelphia.",
+    "paragraphs": [
+      "I designed and built a site for beta+, an electronic musician in Philadelphia. It brought the music, videos and upcoming shows together, with a blue masthead and a custom icon font.",
+      "The original delivery ZIP still has the HTML, styles and graphics. This preview shows the masthead, with a small fix to keep the logo from being cropped."
+    ],
+    "image": "/static/archive/betaplus-page.webp",
+    "dateNote": "The delivery ZIP contains files dated 26 February–1 March 2013. Its credits identify me as the designer and developer; those file dates do not establish the launch date.",
+    "imageCaption": "The original beta+ masthead.",
+    "gallery": [
+      [
+        "betaplus-music.webp",
+        "The release countdown and music-page layout. Old embeds are omitted."
+      ],
+      [
+        "betaplus-mobile.webp",
+        "The restored beta+ design at phone width.",
+        "portrait"
+      ]
+    ],
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/betaplus/"
+      ]
+    ],
+    "restoreNote": "The original page layout, with obsolete music embeds and contact details removed."
+  },
+  {
+    "slug": "exun-2013",
+    "title": "Exun 2013",
+    "year": 2013,
+    "dateLabel": "November 2013",
+    "category": "design",
+    "summary": "A school design competition entry, with blue, angular illustrations.",
+    "paragraphs": [
+      "I worked with Panini Pandey and Aditya Garg on this design for Exun 2013. We made angular blue illustrations and wrote out the thinking behind the shapes and colors.",
+      "I’ve kept the RV and palette artwork here, along with the original page layout. The copy has been edited for this archive."
+    ],
+    "image": "/static/archive/exun-design.webp",
+    "dateNote": "The recovered folder identifies Exun 2013, and its HTML is dated 29 November 2013. The original page credits our team at Code Warriors.",
+    "imageCaption": "The restored Exun 2013 page.",
+    "gallery": [
+      [
+        "exun-rv.webp",
+        "The original RV illustration and its page layout."
+      ],
+      [
+        "exun-palette.webp",
+        "The original palette illustration and blue facets."
+      ]
+    ],
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/exun-2013/"
+      ]
+    ],
+    "restoreNote": "Original layout and artwork, with edited copy."
+  },
+  {
+    "slug": "tldrtech",
+    "title": "TLDR;Tech",
+    "year": 2014,
+    "dateLabel": "May–June 2014",
+    "category": "design",
+    "summary": "A tech news blog I started with two friends, with short summaries and a theme I designed.",
+    "paragraphs": [
+      "Two friends and I started TLDR;Tech to publish short tech news summaries. I spent a lot of time on the design and building the theme, but we only kept it going for a few weeks.",
+      "I found two screenshots of the original design, including one saved with my 2014 portfolio. Wayback preserves the homepage’s news posts, but its stylesheet is still missing."
+    ],
+    "image": "/static/archive/tldrtech.webp",
+    "dateNote": "I linked to tldrte.ch in a blog post on 28 May 2014. The earliest Wayback homepage capture is dated 2 June 2014; the screenshot shows news from 5 June. These are surviving records, not a confirmed launch date.",
+    "links": [
+      [
+        "View original screenshot",
+        "/static/archive/tldrtech-portfolio.webp"
+      ],
+      [
+        "Archived site · 2 June 2014",
+        "https://web.archive.org/web/20140602031309/http://tldrte.ch/"
+      ],
+      [
+        "My notes on building the theme",
+        "https://nmn.gl/blog/images-and-excerpts-a-few-practical-problems-with-ghost"
+      ]
+    ],
+    "restoreNote": "The original screenshots survive. The Wayback page is missing its stylesheet.",
+    "imageCaption": "The original TLDR;Tech screenshot showing news from June 2014.",
+    "gallery": [
+      [
+        "tldrtech-portfolio.webp",
+        "The TLDR;Tech homepage image saved with my July 2014 portfolio."
+      ]
+    ]
+  },
+  {
+    "slug": "agrobot-cropstor",
+    "title": "Agrobot & Cropstor",
+    "year": 2014,
+    "dateLabel": "c. August 2014",
+    "category": "design",
+    "summary": "My competition work on irrigation and crop storage.",
+    "paragraphs": [
+      "I worked on two agricultural product concepts for JAD. Agrobot used moisture readings to show how a sensor-based irrigation system could work. Cropstor was a warehouse interface for recording farmers and their produce.",
+      "These are the original product pages, phone mockups and animation from that project."
+    ],
+    "image": "/static/archive/agrobot-cropstor-page.webp",
+    "dateNote": "The surviving product pages and assets are timestamped 1 August 2014. This dates the recovered edition, not a verified public launch.",
+    "gallery": [
+      [
+        "agrobot-cropstor-products.webp",
+        "The Agrobot and Cropstor product concepts."
+      ],
+      [
+        "agrobot-cropstor-cropstor-page.webp",
+        "The original Cropstor presentation page."
+      ],
+      [
+        "agrobot-cropstor-cropstor-detail.webp",
+        "A closer look at the warehouse-management concept."
+      ],
+      [
+        "agrobot-screen.webp",
+        "Agrobot’s mobile interface."
+      ],
+      [
+        "cropstor-screen.webp",
+        "A warehouse interface screen."
+      ]
+    ],
+    "video": "agrobot-rotation.mp4",
+    "videoCaption": "Original project motion study, preserved from the 2014 files.",
+    "imageCaption": "The JAD project homepage.",
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/agrobot-cropstor/"
+      ]
+    ],
+    "restoreNote": "Restored from the original files. Open any image at full size."
+  },
+  {
+    "slug": "code-warriors",
+    "title": "Code Warriors",
+    "year": 2014,
+    "dateLabel": "2014",
+    "category": "design",
+    "summary": "The site I made for my school’s technology club.",
+    "paragraphs": [
+      "“Hello world. We’re the Code Warriors.” I made this site for the technology club at DPS Vasant Kunj, with pages about our projects and competitions.",
+      "This is the homepage announcing Code Wars 2014."
+    ],
+    "image": "/static/archive/code-warriors-page.webp",
+    "dateNote": "The page itself names Code Wars 2014; the recovered files are dated November 2014.",
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/code-warriors/"
+      ],
+      [
+        "Earlier homepage · 17 May 2014",
+        "https://web.archive.org/web/20140517183302/http://code-warriors.org/"
+      ]
+    ],
+    "imageCaption": "The Code Warriors homepage. Its missing background photograph is not reconstructed.",
+    "gallery": [
+      [
+        "code-warriors-competition.webp",
+        "The original Code Wars 2014 section."
+      ],
+      [
+        "code-warriors-team.webp",
+        "The original competition photograph and layout."
+      ],
+      [
+        "code-warriors-blog.webp",
+        "The blog layout, including the original placeholder post previews."
+      ]
+    ],
+    "restoreNote": "Restored from the original files. Open any image at full size."
+  },
+  {
+    "slug": "code-in",
+    "title": "Google Code-in & FOSSASIA",
+    "year": 2014,
+    "dateLabel": "December 2014–January 2015",
+    "category": "learning",
+    "summary": "My tools and tutorials from Google Code-in with FOSSASIA.",
+    "paragraphs": [
+      "I worked on small utilities during Code-in, including an angle converter and a JSON validator. I also made an LXDE wallpaper and wrote tutorials about Jekyll, automated testing and p5.js.",
+      "You can read four of those tutorials below, including one about moving a MediaWiki installation."
+    ],
+    "image": "/static/archive/code-in.webp",
+    "dateNote": "The surviving repository runs from 8 December 2014 to 17 January 2015.",
+    "gallery": [
+      [
+        "codein-wallpaper.webp",
+        "An original LXDE wallpaper from the Code-in collection."
+      ],
+      [
+        "codein-converter.webp",
+        "The original angle-converter layout, running new local conversion code."
+      ]
+    ],
+    "reading": true,
+    "links": [
+      [
+        "Try the angle converter",
+        "/static/restored/code-in/"
+      ]
+    ],
+    "restoreNote": "The converter works locally. I corrected the original full-circle calculation."
+  },
+  {
+    "slug": "physics",
+    "title": "Physics, made visible",
+    "year": 2015,
+    "dateLabel": "February 2015",
+    "category": "learning",
+    "summary": "I turned my physics coursework into browser simulations.",
+    "paragraphs": [
+      "I wanted to play with the physics I was learning in class, so I made simulations for things like oscillation and collisions. You can change the inputs and watch what happens in the Physics collection."
+    ],
+    "image": "/static/archive/physics-simulation-1.webp",
+    "dateNote": "February 2015 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Explore the simulations",
+        "https://nmn.gl/physics/"
+      ],
+      [
+        "Archived site · 13 December 2015",
+        "https://web.archive.org/web/20151213040721/http://projects.namanyayg.com/gyan/"
+      ]
+    ],
+    "imageCaption": "The AC generator simulator.",
+    "gallery": [
+      [
+        "physics-simulation-2.webp",
+        "The P–N junction diode visualization."
+      ]
+    ]
+  },
+  {
+    "slug": "karya",
+    "title": "Karya",
+    "year": 2015,
+    "dateLabel": "May 2015",
+    "category": "apps",
+    "summary": "My to-do app for choosing three priorities each day.",
+    "paragraphs": [
+      "I built Karya around a short list: three priorities in the morning, then a check-in at night. Choosing what goes on the list is part of using it.",
+      "I’ve restored the original interface as well as the small list below. Both save your priorities in your browser; the old account server is disconnected."
+    ],
+    "image": "/static/archive/karya-original.webp",
+    "dateNote": "The first surviving commit is dated 11 May 2015; the last is from November 2015.",
+    "interactive": "karya",
+    "links": [
+      [
+        "Try the original interface",
+        "/static/restored/karya/app/"
+      ],
+      [
+        "Archived site · 13 December 2015",
+        "https://web.archive.org/web/20151213040659/http://karya.namanyayg.com/"
+      ]
+    ],
+    "imageCaption": "Karya’s original three-priority interface.",
+    "gallery": [
+      [
+        "karya-priorities.webp",
+        "The restored list with example priorities and one item completed."
+      ],
+      [
+        "karya-roadmap.webp",
+        "The original welcome page and early roadmap."
+      ]
+    ]
+  },
+  {
+    "slug": "libo",
+    "title": "Libo",
+    "year": 2015,
+    "dateLabel": "August 2015",
+    "category": "apps",
+    "summary": "My mobile app concept for household budgeting.",
+    "paragraphs": [
+      "I designed Libo to show household expenses and spending history, with a flow for adding a new expense.",
+      "These are the original landing page and mobile screens from the competition project."
+    ],
+    "image": "/static/archive/libo-page.webp",
+    "dateNote": "The repository records work on 27–28 August 2015.",
+    "gallery": [
+      [
+        "libo-overview.webp",
+        "The original expense overview, with the prototype’s sample amounts.",
+        "portrait"
+      ],
+      [
+        "libo-add.webp",
+        "The Add Expenditure screen. This archive does not save purchases.",
+        "portrait"
+      ],
+      [
+        "libo-history.webp",
+        "The original purchase-history screen.",
+        "portrait"
+      ],
+      [
+        "libo-splash.webp",
+        "An original Libo mobile screen."
+      ]
+    ],
+    "imageCaption": "Libo’s original landing-page design.",
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/libo/"
+      ]
+    ],
+    "restoreNote": "Browse the original prototype screens with their sample amounts. Purchases are not saved."
+  },
+  {
+    "slug": "digital-india",
+    "title": "Digital India",
+    "year": 2015,
+    "dateLabel": "c. October 2015",
+    "category": "design",
+    "summary": "An app mockup I made for C.O.R.E.",
+    "paragraphs": [
+      "I made this Digital India mockup for C.O.R.E. It puts news and program information into a mobile interface. The screenshot shows the original screens."
+    ],
+    "image": "/static/archive/digital-india-home.webp",
+    "dateNote": "The HTML, stylesheet and images carry 27 October 2015 timestamps.",
+    "imageCaption": "The original Digital India app homepage.",
+    "gallery": [
+      [
+        "digital-india-hospital.webp",
+        "The hospital-services mockup. Its buttons are not connected to real services.",
+        "portrait"
+      ]
+    ],
+    "imagePortrait": true,
+    "links": [
+      [
+        "Open restored site",
+        "/static/restored/digital-india/"
+      ]
+    ],
+    "restoreNote": "A browsable app mockup. Hospital services are not connected."
+  },
+  {
+    "slug": "bandc",
+    "title": "Bulls & Cows",
+    "year": 2015,
+    "dateLabel": "November 2015",
+    "category": "games",
+    "summary": "We studied Bulls & Cows and wrote a paper in 48 hours.",
+    "paragraphs": [
+      "Aditya and I spent the C.O.R.E. hackathon studying Bulls & Cows and the algorithms used to solve it. We wrote a research paper and a JavaScript demo in 48 hours.",
+      "It was our first time using LaTeX, and the project won first prize."
+    ],
+    "image": "/static/archive/bandc-game.webp",
+    "dateNote": "November 2015 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Try the solver",
+        "https://nmn.gl/moo/"
+      ],
+      [
+        "Read the paper",
+        "https://vixra.org/pdf/1601.0302v1.pdf"
+      ],
+      [
+        "Archived site · 30 March 2018",
+        "https://web.archive.org/web/20180330133815/http://projects.namanyayg.com/moo/"
+      ]
+    ],
+    "imageCaption": "The original Bulls and Cows interface.",
+    "gallery": [
+      [
+        "bandc-solution.webp",
+        "The solver working through an example number."
+      ]
+    ]
+  },
+  {
+    "slug": "unexpend",
+    "title": "Unexpend",
+    "year": 2016,
+    "dateLabel": "June–August 2016",
+    "category": "apps",
+    "summary": "My search engine for comparing prices across stores.",
+    "paragraphs": [
+      "I built Unexpend to compare products across stores. It had parsers for Amazon and Flipkart, and a cache for search results.",
+      "I recovered the homepage’s stylesheet and background image. You can open that design again, though product searches and prices are no longer connected."
+    ],
+    "image": "/static/archive/unexpend-home.webp",
+    "dateNote": "The surviving Git history begins on 23 June 2016 and continues into August 2016.",
+    "links": [
+      [
+        "Open restored homepage",
+        "/static/restored/unexpend/"
+      ],
+      [
+        "Archived site · 11 August 2016",
+        "https://web.archive.org/web/20160811135946/http://unexpend.com/"
+      ]
+    ],
+    "imageCaption": "The 2016 homepage with its original background and stylesheet.",
+    "gallery": [
+      [
+        "unexpend.webp",
+        "The original Unexpend cover artwork."
+      ]
+    ],
+    "restoreNote": "The homepage is restored; product search is disconnected."
+  },
+  {
+    "slug": "playtogether",
+    "title": "PlayTogether",
+    "year": 2016,
+    "dateLabel": "October 2016",
+    "category": "apps",
+    "summary": "I made a shared YouTube player so people could watch together.",
+    "paragraphs": [
+      "I used Socket.IO to share playback actions between YouTube players. You could paste a link, start a room and watch together, with everyone’s player kept in sync.",
+      "This is the original prototype. The room server is no longer connected."
+    ],
+    "image": "/static/archive/playtogether.webp",
+    "dateNote": "The surviving repository contains four commits from 1 October 2016.",
+    "links": [
+      [
+        "Open original prototype",
+        "/static/restored/playtogether/"
+      ]
+    ],
+    "gallery": [
+      [
+        "playtogether-home.webp",
+        "The original landing page where a shared viewing room would begin."
+      ]
+    ],
+    "restoreNote": "The original interface survives. Rooms and shared playback are disconnected."
+  },
+  {
+    "slug": "dubmaps",
+    "title": "DubMaps",
+    "year": 2016,
+    "dateLabel": "October 2016",
+    "category": "apps",
+    "summary": "My campus map for classes and events at the University of Washington.",
+    "paragraphs": [
+      "I put classes and scheduled events on a map of the UW campus, attached to the buildings where they happened.",
+      "The map here was redrawn from the original building coordinates. It doesn’t include personal records or old class schedules."
+    ],
+    "image": "/static/archive/dubmaps.svg",
+    "dateNote": "The repository begins on 15 October 2016 and continues through 17 October 2016.",
+    "links": [
+      [
+        "Archived site · 22 October 2016",
+        "https://web.archive.org/web/20161022171215/http://dubmaps.com/"
+      ]
+    ]
+  },
+  {
+    "slug": "richie",
+    "title": "Richie",
+    "year": 2016,
+    "dateLabel": "June 2016",
+    "category": "apps",
+    "summary": "A budgeting bot I could talk to through chat.",
+    "paragraphs": [
+      "I built Richie to track a budget through messages. It could record income and spending, account for recurring expenses, and tell you how much was left for the day or week.",
+      "The code connects a Messenger-style webhook to a message handler and a small local database. Forty commits survive from 6 June 2016. The account connection is no longer running."
+    ],
+    "textOnly": true,
+    "dateNote": "The repository contains 40 commits dated 6 June 2016. The original message handler establishes the budgeting features described here.",
+    "restoreNote": "The budgeting logic survives, but I haven’t recovered the chat interface."
+  },
+  {
+    "slug": "proxydo",
+    "title": "Proxydo",
+    "year": 2016,
+    "dateLabel": "2016–2017",
+    "category": "apps",
+    "summary": "My small tool for creating temporary proxy servers on DigitalOcean.",
+    "paragraphs": [
+      "I wrote Proxydo to create a small server, install a proxy and return its address. It also had controls for removing servers when they were no longer needed.",
+      "The surviving code records an early attempt at automating infrastructure. This entry documents the idea; the old service isn’t running."
+    ],
+    "textOnly": true,
+    "dateNote": "Repository history runs from 25 June 2016 to 6 September 2017. The original server routes establish the provisioning and removal behavior.",
+    "restoreNote": "The server code survives. I haven’t recovered a standalone interface."
+  },
+  {
+    "slug": "techathlon",
+    "title": "Techathlon",
+    "year": 2016,
+    "dateLabel": "2016",
+    "category": "games",
+    "summary": "Our Code Warriors puzzle hunt, with clues hidden across web pages.",
+    "paragraphs": [
+      "Techathlon was our 2016 puzzle hunt at Code Warriors. The surviving site has puzzle pages, a leaderboard and a deliberately misleading 404 page with a clue hidden in its source.",
+      "I’m keeping its place in the timeline while the remaining puzzle files are recovered. The original game isn’t playable here yet."
+    ],
+    "textOnly": true,
+    "dateNote": "The original homepage names Techathlon 2016. Several puzzle files survive but have not yet been recovered for this archive.",
+    "restoreNote": "Only part of the puzzle site is readable. I haven’t recovered enough to make it playable."
+  },
+  {
+    "slug": "visionary",
+    "title": "Visionary",
+    "year": 2016,
+    "dateLabel": "October 2016",
+    "category": "apps",
+    "summary": "A DubHacks prototype for reading a timetable from an image.",
+    "paragraphs": [
+      "I worked on Visionary at DubHacks in 2016. The prototype sent a timetable image through Microsoft’s OCR service, then pulled out the weekdays, courses and rooms into structured data.",
+      "The parser survives in the original code. It expected a particular timetable layout; this wasn’t a general-purpose document reader."
+    ],
+    "textOnly": true,
+    "dateNote": "The DubHacks repository contains two commits on 16 October 2016. Its OCR request and parsing code establish the behavior described here.",
+    "restoreNote": "The timetable parser survives, but there is no recovered OCR demo to run here."
+  },
+  {
+    "slug": "lccpp",
+    "title": "Less Confusing C++",
+    "year": 2017,
+    "dateLabel": "June 2017",
+    "category": "learning",
+    "summary": "I rewrote my school’s C++ coursework as a free book.",
+    "paragraphs": [
+      "I was frustrated with the study material for my introductory C++ course. I thought the structure could be much clearer, so I wrote the book I wanted to learn from.",
+      "I wrote it for other students. The book and a sample are still on Leanpub."
+    ],
+    "image": "/static/lab/lccpp.png",
+    "dateNote": "June 2017 is the publication date recorded in the existing portfolio, rather than a verified manuscript start date.",
+    "links": [
+      [
+        "Read the book",
+        "https://leanpub.com/lessconfusingcpp"
+      ],
+      [
+        "Read the sample PDF",
+        "https://leanpub.com/lessconfusingcpp/sample.pdf"
+      ],
+      [
+        "Archived site · 26 August 2019",
+        "https://web.archive.org/web/20190826044032/https://leanpub.com/lessconfusingcpp"
+      ]
+    ],
+    "gallery": [
+      [
+        "lccpp-contents.webp",
+        "The book’s table of contents on Leanpub, captured in October 2026."
+      ]
+    ]
+  },
+  {
+    "slug": "portfolio-2018",
+    "title": "A portfolio in motion",
+    "year": 2018,
+    "dateLabel": "May–July 2018",
+    "category": "design",
+    "summary": "My 2018 portfolio, with client mockups and animated transitions.",
+    "paragraphs": [
+      "I was working as a web and blockchain consultant when I made this edition of my portfolio. I used project mockups and animated transitions to show the client work.",
+      "I’ve restored both editions so you can browse them again. The 2018 version includes the original client-work layouts; the later snapshot preserves the design I was using in November 2023."
+    ],
+    "image": "/static/archive/portfolio-2018-page.webp",
+    "dateNote": "The portfolio repository starts on 9 May 2018; its animation and responsive-layout commits continue into July. The later snapshot is dated November 2023.",
+    "gallery": [
+      [
+        "portfolio-2018-astepahead.webp",
+        "The A Step Ahead case-study layout."
+      ],
+      [
+        "portfolio-2018-autolo.webp",
+        "The Autolo case-study layout."
+      ],
+      [
+        "portfolio-2018-asianfanfics.webp",
+        "The AsianFanfics case-study layout."
+      ],
+      [
+        "portfolio-2018-lownotes.webp",
+        "The Low Notes Music case-study layout."
+      ],
+      [
+        "portfolio-2023-page.webp",
+        "The introduction from the November 2023 design snapshot."
+      ],
+      [
+        "portfolio-2023-ventures.webp",
+        "The ventures section from the later portfolio."
+      ],
+      [
+        "portfolio-original-astepahead.webp",
+        "The original A Step Ahead screenshot saved with my 2018 portfolio."
+      ],
+      [
+        "portfolio-original-autolo.webp",
+        "The original Autolo screenshot saved with my 2018 portfolio."
+      ],
+      [
+        "portfolio-original-asianfanfics.webp",
+        "The original AsianFanfics screenshot saved with my 2018 portfolio."
+      ],
+      [
+        "portfolio-original-lownotes.webp",
+        "The original Low Notes Music screenshot saved with my 2018 portfolio."
+      ]
+    ],
+    "links": [
+      [
+        "Open 2018 portfolio",
+        "/static/restored/portfolio-2018/"
+      ],
+      [
+        "Open 2023 portfolio",
+        "/static/restored/portfolio-2023/"
+      ],
+      [
+        "Archived site · 16 August 2018",
+        "https://web.archive.org/web/20180816163628/http://nmn.gl/"
+      ]
+    ],
+    "imageCaption": "The restored 2018 portfolio introduction.",
+    "restoreNote": "Static snapshots of the two editions, with contact forms removed."
+  },
+  {
+    "slug": "karma",
+    "title": "Karma",
+    "year": 2019,
+    "dateLabel": "2019",
+    "category": "apps",
+    "summary": "My dashboard for finding freelance opportunities on Reddit.",
+    "paragraphs": [
+      "I built Karma to collect posts from freelance-job communities on Reddit and read them in one place. It filtered out some listings, linked back to the original posts, and let me hide ones I wasn’t interested in.",
+      "The dashboard and collection code survive. I’d started an analyzer, but its scoring was still a placeholder."
+    ],
+    "textOnly": true,
+    "dateNote": "The surviving repository commit is dated 8 October 2019, with a migration file dated July 2019. The source names the forhire, DesignJobs and jobbit communities.",
+    "restoreNote": "I’ve recovered the application source, but not a working archive of its job feed."
+  },
+  {
+    "slug": "indiasmile",
+    "title": "IndiaSmile",
+    "year": 2020,
+    "dateLabel": "June 2020",
+    "category": "apps",
+    "summary": "We made a COVID tracker and community during lockdown.",
+    "paragraphs": [
+      "When COVID hit, I wanted a way for my friends and family to stay informed, and somewhere to unwind. My team and I made IndiaSmile, combining pandemic statistics with resources and a WhatsApp and Telegram community.",
+      "The community grew to more than 2,500 members. As traffic increased, I had to adapt the backend to keep up."
+    ],
+    "image": "/static/lab/indiasmile.png",
+    "dateNote": "June 2020 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Visit IndiaSmile",
+        "https://indiasmile.github.io/"
+      ],
+      [
+        "Archived site · 8 March 2021",
+        "https://web.archive.org/web/20210308150157/https://indiasmile.org///"
+      ]
+    ],
+    "gallery": [
+      [
+        "indiasmile-home.webp",
+        "The surviving IndiaSmile homepage, rendered in October 2026."
+      ],
+      [
+        "indiasmile-categories.webp",
+        "The entertainment and learning sections from the lockdown site."
+      ]
+    ],
+    "restoreNote": "A record of the 2020 lockdown project. Its health information and community links may be out of date."
+  },
+  {
+    "slug": "nataco",
+    "title": "Nataco",
+    "year": 2021,
+    "dateLabel": "2020–2021",
+    "category": "design",
+    "summary": "My studio’s website, with custom illustrations and a 3D animation.",
+    "paragraphs": [
+      "At Nataco, we worked on web applications, Shopify sites and design subscriptions. Our website combined custom illustrations with expressive type and a 3D scene.",
+      "I’ve restored both designs, including the earlier homepage captured in August 2020. The later site’s original animation and illustrations are here too."
+    ],
+    "image": "/static/archive/nataco-page.webp",
+    "dateNote": "The recovered site repository starts on 23 February 2020 and includes a Dyeus → Nataco rename on 24 June 2021. A separate Nataco homepage was already archived on 13 August 2020; the repository rename does not date the brand’s beginning.",
+    "gallery": [
+      [
+        "nataco-studio.webp",
+        "The studio introduction and original illustrations."
+      ],
+      [
+        "nataco-services-home.webp",
+        "The services section of the homepage."
+      ],
+      [
+        "nataco-services-page.webp",
+        "The restored What We Do page."
+      ],
+      [
+        "nataco-illustration-1.svg",
+        "An original illustration from the site’s visual system."
+      ],
+      [
+        "nataco-illustration-2.svg",
+        "Another illustration from the same collection."
+      ],
+      [
+        "nataco-2020-home.webp",
+        "The earlier Nataco homepage from August 2020, with its original stylesheet."
+      ],
+      [
+        "nataco-2020-about.webp",
+        "The studio introduction from the earlier design."
+      ]
+    ],
+    "video": "nataco-hero.webm",
+    "videoCaption": "The original Nataco hero animation. Use the player controls to watch or pause.",
+    "links": [
+      [
+        "Open 2020 homepage",
+        "/static/restored/nataco-2020/"
+      ],
+      [
+        "Open restored site",
+        "/static/restored/nataco/"
+      ],
+      [
+        "Earlier homepage · 13 August 2020",
+        "https://web.archive.org/web/20200813062639/https://nataco.us/"
+      ]
+    ],
+    "imageCaption": "Nataco’s restored homepage and original 3D scene.",
+    "restoreNote": "Both editions are browsable. The earlier page holds its scroll-animated headings still; the later animation plays below."
+  },
+  {
+    "slug": "kevin",
+    "title": "Kevin",
+    "year": 2024,
+    "dateLabel": "March 2024",
+    "category": "apps",
+    "summary": "My open-source interface for an AI software engineer.",
+    "paragraphs": [
+      "I’d wanted to make a bot that could write code for me for a long time. Kevin was my open-source interface for an AI software engineer, inspired by Devin and named for Kevin Mitnick."
+    ],
+    "image": "/static/archive/kevin-interface.webp",
+    "dateNote": "March 2024 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Open recovered interface",
+        "/static/restored/kevin/"
+      ],
+      [
+        "Explore the source",
+        "https://github.com/namanyayg/kevin-coder-ai"
+      ]
+    ],
+    "imageCaption": "The recovered 2024 Kevin interface, with its terminal disconnected.",
+    "gallery": [
+      [
+        "kevin-notes.webp",
+        "My original notes on why I built Kevin and what I planned to add."
+      ]
+    ],
+    "restoreNote": "A static view of the original interface. It does not ask for API keys or execute code."
+  },
+  {
+    "slug": "aiindians",
+    "title": "AI Indians",
+    "year": 2024,
+    "dateLabel": "June 2024",
+    "category": "apps",
+    "summary": "My directory and leaderboard for India’s AI builders.",
+    "paragraphs": [
+      "I made AI Indians to bring Indian AI startups into one directory, with a leaderboard tracking their growth."
+    ],
+    "image": "/static/archive/aiindians-projects.webp",
+    "dateNote": "The restored static build is from 17 June 2024. Wayback also preserves a homepage capture from 11 June.",
+    "links": [
+      [
+        "Browse the saved directory",
+        "/static/restored/aiindians/"
+      ],
+      [
+        "Explore the source",
+        "https://github.com/namanyayg/aiindians"
+      ],
+      [
+        "Archived site · 11 June 2024",
+        "https://web.archive.org/web/20240611143154/http://aiindians.org/"
+      ]
+    ],
+    "imageCaption": "The projects directory from the saved 17 June 2024 build.",
+    "gallery": [
+      [
+        "aiindians-people.webp",
+        "The people directory in the same June 2024 build."
+      ],
+      [
+        "aiindians-communities.webp",
+        "The original communities page."
+      ]
+    ],
+    "restoreNote": "Projects, people and communities are browsable. Some original profile photos are unavailable."
+  },
+  {
+    "slug": "air",
+    "title": "Air",
+    "year": 2024,
+    "dateLabel": "November 2024",
+    "category": "apps",
+    "summary": "I used illustrations to explain what an air-quality reading means.",
+    "paragraphs": [
+      "I made Air to explain AQI readings with a calculator and illustrations people could share."
+    ],
+    "image": "/static/lab/air.png",
+    "dateNote": "November 2024 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Explore Air",
+        "https://air.nmn.gl/"
+      ],
+      [
+        "Archived site · 15 November 2024",
+        "https://web.archive.org/web/20241115112513/https://air.nmn.gl/"
+      ]
+    ],
+    "gallery": [
+      [
+        "air-current-home.webp",
+        "The live Air interface, captured in October 2026. The reading is from that capture."
+      ],
+      [
+        "air-current-details.webp",
+        "A further view of the current interface, rather than a 2024 archive capture."
+      ]
+    ]
+  },
+  {
+    "slug": "giga",
+    "title": "Giga",
+    "year": 2025,
+    "dateLabel": "January 2025",
+    "category": "apps",
+    "summary": "My AI coding assistant, built around understanding a whole codebase.",
+    "paragraphs": [
+      "I built Giga to keep codebase context available while helping with testing, debugging and integrations."
+    ],
+    "image": "/static/lab/giga.png",
+    "dateNote": "January 2025 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Visit Giga",
+        "https://gigamind.dev/context"
+      ],
+      [
+        "Archived site · 11 March 2025",
+        "https://web.archive.org/web/20250311091535/http://gigamind.dev/"
+      ]
+    ],
+    "gallery": [
+      [
+        "giga-current-home.webp",
+        "The current Giga website, captured in October 2026. The original launch preview is above."
+      ]
+    ]
+  },
+  {
+    "slug": "trends-ai",
+    "title": "Trend Analyzer",
+    "year": 2025,
+    "dateLabel": "January 2025",
+    "category": "apps",
+    "summary": "My tool for finding recurring topics in online discussions.",
+    "paragraphs": [
+      "I made Trend Analyzer to gather online discussions and find recurring topics, so there was less scrolling to do when researching something."
+    ],
+    "image": "/static/lab/trends-ai.png",
+    "dateNote": "January 2025 is the date recorded in the existing portfolio.",
+    "links": [
+      [
+        "Open Trend Analyzer",
+        "https://trends.nmn.gl/"
+      ],
+      [
+        "Archived site · 19 June 2025",
+        "https://web.archive.org/web/20250619095730/https://trends.nmn.gl/"
+      ]
+    ],
+    "gallery": [
+      [
+        "trends-current-interface.webp",
+        "The current Trend Analyzer interface, captured in October 2026 without running a search."
+      ]
+    ]
+  }
+]
