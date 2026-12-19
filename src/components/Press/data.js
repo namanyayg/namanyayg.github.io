@@ -49,6 +49,16 @@ export const quotes = [
 
 export default [
   {
+    id: 'bay-signal',
+    outlet: 'The Bay Signal',
+    label: 'The Bay Signal',
+    title: 'Y Combinator Founder Explains How He Got 1,000 Signups in a Week',
+    date: 'Dec 2026',
+    type: 'podcast',
+    url: 'https://www.youtube.com/watch?v=Srmh4fmGYkg',
+    note: 'Guest interview with host Francisk Hanchar, San Francisco. 33 minutes on founder-led growth, outreach and PumpGTM.'
+  },
+  {
     id: 'solo-founders-podcast',
     outlet: 'Solo Founders Podcast',
     label: 'Solo Founders',
@@ -378,6 +388,7 @@ export const videos = [
   { id: 'chaiaurcode', creator: 'Chai aur Code', title: 'New Junior Developers Can’t Actually Code', url: 'https://www.youtube.com/watch?v=BQTaBibVbo4', subs: '600k+' },
   { id: 'singhinusa', creator: 'Singh in USA', title: 'DeepSeek R1: Illiterate Programmers Need to Listen!!', url: 'https://youtu.be/l3bMo7oIQhU', subs: '1M+' },
   { id: 'donthedeveloper', creator: 'DonTheDeveloper', title: 'AI is Creating a Generation of Bad Software Engineers', url: 'https://www.youtube.com/watch?v=NYcqIAr6Rnw' },
+  { id: 'baysignal', creator: 'The Bay Signal (Francisk Hanchar)', title: 'Y Combinator Founder Explains How He Got 1,000 Signups in a Week', url: 'https://www.youtube.com/watch?v=Srmh4fmGYkg', guest: true },
   { id: 'solofounders', creator: 'Solo Founders Podcast (Julian Weisser)', title: 'Searching For A Co-Founder Is How You Get A Bad One', url: 'https://podcasts.apple.com/us/podcast/searching-for-a-co-founder-is-how-you-get-a-bad-one/id1881721449?i=1000784403426', guest: true },
   { id: 'bigthinking', creator: 'Big Thinking #20 (Zaid Al Kazemi)', title: 'Solving AI Hallucinations — Namanyay Goel', url: 'https://www.youtube.com/watch?v=oSrchZdmtCc', guest: true }
 ]
